@@ -1,0 +1,133 @@
+# Omarchy shell surfaces for Malinoois.
+# Overrides menu, launcher, tooltip, and focused/hovered control borders to use
+# the Malinoois amber accent (hyprland.active-border = #e68e0d).
+
+[bar]
+background       = "#101112"
+background-alpha = 1.0
+text             = "#c8cacc"
+active           = "#d35f5f"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "#e68e0d"
+active-border-foreground = "#c8cacc"
+
+[controls]
+normal-color        = "#c8cacc"
+normal-fill-alpha   = 0.04
+normal-border       = "#c8cacc"
+normal-border-width = 1
+normal-border-alpha = 0.4
+
+hover-cursor-color        = "#c8cacc"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#e68e0d"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.55
+
+focus-color        = "#c8cacc"
+focus-fill-alpha   = 0.08
+focus-border       = "#e68e0d"
+focus-border-width = 1
+focus-border-alpha = 0.70
+
+selected-color        = "#c8cacc"
+selected-fill-alpha   = 0.18
+selected-border       = "#e68e0d"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#101112"
+background-alpha = 1.0
+text             = "#c8cacc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#101112"
+background-alpha = 0.97
+text             = "#c8cacc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#101112"
+background-alpha = 1.0
+text             = "#c8cacc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#e68e0d"
+
+[launcher]
+background                = "#101112"
+background-alpha          = 0.95
+text                      = "#c8cacc"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#101112"
+scrim-alpha               = 0.5
+selected-background       = "#c8cacc"
+selected-background-alpha = 0.08
+selected-text             = "#e68e0d"
+selected-border           = "hyprland.active-border"
+selected-border-alpha     = 0.65
+
+[menu]
+background                = "#101112"
+background-alpha          = 1.0
+text                      = "#c8cacc"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#101112"
+scrim-alpha               = 0.5
+selected-background       = "#c8cacc"
+selected-background-alpha = 0.08
+selected-text             = "#e68e0d"
+selected-border           = "hyprland.active-border"
+selected-border-alpha     = 0.65
+
+[polkit]
+background       = "#101112"
+background-alpha = 1.0
+text             = "#c8cacc"
+text-error       = "#d35f5f"
+border           = "hyprland.active-border"
+border-error     = "#d35f5f"
+border-alpha     = 1.0
+scrim            = "#101112"
+scrim-alpha      = 0.5
+accent           = "#e68e0d"
+
+[lock]
+background       = "#101112"
+background-alpha = 0.8
+text             = "#c8cacc"
+placeholder      = "#898b8d"
+text-error       = "#d35f5f"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#d35f5f"
+border-alpha     = 1.0
+selection        = "#e68e0d"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#c8cacc"
+selected-border         = "#e68e0d"
+selected-border-alpha   = 1.0
+unselected-border       = "#c8cacc"
+unselected-border-alpha = 0.28
